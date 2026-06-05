@@ -1,6 +1,6 @@
 # Pearl Legal Issue Summarizer
 
-Production-quality prompt engineering submission for the Pearl Prompt Engineer Technical Challenge.
+Prompt engineering submission for the Pearl Prompt Engineer Technical Challenge.
 
 The system converts noisy legal intake questions into one-line legal issue headlines and appends a US state code only when the evidence is highly confident.
 
