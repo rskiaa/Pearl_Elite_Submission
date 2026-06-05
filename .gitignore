@@ -1,0 +1,8 @@
+.env
+**pycache**/
+__pycache__/
+.pytest_cache/
+.ipynb_checkpoints/
+output.csv
+logs/
+.github/workflows/python.yml
